@@ -1,0 +1,6 @@
+[submodule "Paradox/vendor/spdlog"]
+	path = Paradox/vendor/spdlog
+	url = https://github.com/stephen-os/spdlog
+[submodule "Paradox/vendor/juce"]
+	path = Paradox/vendor/juce
+	url = https://github.com/stephen-os/JUCE

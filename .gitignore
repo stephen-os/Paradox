@@ -1,0 +1,13 @@
+# Ignore Visual Studio temporary files 
+/.vs
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+
+# Ignore build output directories
+/bin
+/bin-int
+
+# Ignore log files
+*.log
